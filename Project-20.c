@@ -56,7 +56,7 @@ int main()
         } 
         else 
         {
-            printf("Error! Cannot divide by zero.\n");
+            printf("Error! Cannot divide by zero. \n");
         }
     } 
     else 
